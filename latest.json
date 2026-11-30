@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "apps": {
-    "altered-audio-editor": "altered-audio-editor-v0.70.8",
+    "altered-audio-editor": "altered-audio-editor-v0.70.9",
     "bimcraft": "bimcraft-v0.12.0",
     "capsulecraft": "capsulecraft-v2.8.0",
-    "chromaforge": "chromaforge-v26.48.2",
+    "chromaforge": "chromaforge-v26.49.0",
     "crabcraft": "crabcraft-v0.6.0",
     "datacraft": "datacraft-v0.20.0",
     "dotcraft": "dotcraft-v0.8.0",
@@ -22,7 +22,7 @@
     "rustgis": "rustgis-v0.8.0",
     "statcraft": "statcraft-v0.4.10",
     "subcraft": "subcraft-v0.7.0",
-    "tracedraw": "tracedraw-v0.53.0",
+    "tracedraw": "tracedraw-v0.54.0",
     "transit": "transit-v0.7.5"
   }
 }
