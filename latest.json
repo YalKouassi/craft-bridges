@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "apps": {
-    "altered-audio-editor": "altered-audio-editor-v0.73.5",
+    "altered-audio-editor": "altered-audio-editor-v0.73.7",
     "bimcraft": "bimcraft-v0.12.0",
     "capsulecraft": "capsulecraft-v2.8.0",
-    "chromaforge": "chromaforge-v26.49.2",
+    "chromaforge": "chromaforge-v26.49.3",
     "crabcraft": "crabcraft-v0.7.0",
     "datacraft": "datacraft-v0.20.0",
     "dotcraft": "dotcraft-v0.8.0",
@@ -12,7 +12,7 @@
     "kensaku": "kensaku-v1.0.20",
     "mailcraft": "mailcraft-v0.15.0",
     "mapcraft": "mapcraft-v0.6.8",
-    "notecraft": "notecraft-v0.0.27",
+    "notecraft": "notecraft-v0.0.29",
     "paintcraft": "paintcraft-v0.2.0",
     "paintrs": "paintrs-v0.8.0",
     "picasso-suite": "picasso-suite-v0.9.1",
@@ -21,7 +21,7 @@
     "prowave": "prowave-v0.3.3",
     "rustgis": "rustgis-v0.9.0",
     "statcraft": "statcraft-v0.4.11",
-    "subcraft": "subcraft-v0.8.0",
+    "subcraft": "subcraft-v0.8.1",
     "tracedraw": "tracedraw-v0.58.0",
     "transit": "transit-v0.7.6"
   }
