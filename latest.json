@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "apps": {
-    "altered-audio-editor": "altered-audio-editor-v0.74.6",
+    "altered-audio-editor": "altered-audio-editor-v0.74.7",
     "bimcraft": "bimcraft-v0.12.0",
     "capsulecraft": "capsulecraft-v2.8.0",
     "chromaforge": "chromaforge-v26.49.3",
