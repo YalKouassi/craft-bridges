@@ -12,17 +12,17 @@
     "kensaku": "kensaku-v1.0.20",
     "mailcraft": "mailcraft-v0.15.0",
     "mapcraft": "mapcraft-v0.9.7",
-    "notecraft": "notecraft-v0.0.45",
+    "notecraft": "notecraft-v0.0.46",
     "paintcraft": "paintcraft-v0.2.0",
     "paintrs": "paintrs-v0.8.0",
     "picasso-suite": "picasso-suite-v0.9.1",
     "plancraft": "plancraft-v0.8.0",
     "procraft": "procraft-v0.0.8-beta",
-    "prowave": "prowave-v0.3.3",
+    "prowave": "prowave-v0.4.0",
     "rustgis": "rustgis-v0.14.0",
     "statcraft": "statcraft-v0.4.12",
     "subcraft": "subcraft-v0.8.4",
     "tracedraw": "tracedraw-v0.64.1",
-    "transit": "transit-v0.8.0"
+    "transit": "transit-v0.8.1"
   }
 }
